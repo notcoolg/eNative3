@@ -1,6 +1,5 @@
 ---
 description: March 23rd, 2023
-hidden: true
 ---
 
 # Azura AI API Guide (outdated)
